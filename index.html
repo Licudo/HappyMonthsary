@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+       
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .photo-card {
+            width: 90vw; 
+            max-width: 400px; 
+            background-color: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+            .photo-card img {
+                width: 100%;
+                height: auto;
+                display: block;
+            }
+
+            .photo-card .text {
+                padding: 10px;
+                font-size: 16px;
+                text-align: center;
+                background-color: #fafafa;
+                width: 100%;
+            }
+
+            .photo-card button {
+                width: 80%;
+                margin: 10px 0 20px 0;
+                padding: 12px;
+                border: none;
+                border-radius: 8px;
+                background-color: #6a0dad; 
+                color: white;
+                font-size: 16px;
+                cursor: pointer;
+                transition: background 0.3s;
+            }
+
+                .photo-card button:hover {
+                    background-color: #520a8f;
+                }
+
+        @media only screen and (max-width: 480px) {
+            .photo-card {
+                width: 95vw;
+            }
+
+                .photo-card .text {
+                    font-size: 14px;
+                }
+
+                .photo-card button {
+                    font-size: 14px;
+                    padding: 10px;
+                }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="photo-card">
+        <img src="https://i.pinimg.com/1200x/44/be/df/44bedf325560b231069bd43e61b961a6.jpg" alt="Photo Card Image">
+        <div class="text">Flowers for you my beautiful wife😉</div>
+        <a href="monthsary.html" style="display: block; width: 100%; text-align: center; text-decoration: none;">
+            <button style="width: 80%; padding: 12px; font-size: 16px; border-radius: 8px; background-color: #6a0dad; color: white; border: none; cursor: pointer;">
+                Main Content
+            </button>
+        </a>
+
+
+</body>
+</html>

@@ -1,0 +1,146 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #f7e8ff;
+            font-family: "Poppins", sans-serif;
+            color: #4a2c5b;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        .container {
+            padding: 20px;
+            max-width: 450px;
+            margin: auto;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-top: 20px;
+            animation: fadeIn 1.2s ease;
+        }
+
+        .photo {
+            width: 100%;
+            border-radius: 15px;
+            margin-bottom: 15px;
+        }
+
+        .title {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .message {
+            font-size: 16px;
+            line-height: 1.5;
+            white-space: pre-line;
+            margin-bottom: 10px;
+        }
+
+        .gift-btn {
+            background: #ff5ea2;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 15px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+      
+        .heart {
+            position: fixed;
+            bottom: -10px;
+            color: #ff5ea2;
+            font-size: 20px;
+            animation: floatUp 4s linear infinite;
+            opacity: 0.8;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) translateX(0);
+                opacity: 0.9;
+            }
+
+            100% {
+                transform: translateY(-700px) translateX(30px);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="card">
+            
+
+            <div class="title">Happy 47th Monthsary Baby ❤️</div>
+
+            <div class="message">
+                hii baby happy 47th monthsarry
+                sorry po walaaa akong gift sayo ngayon
+                bawi naalang po ako sa futureeee
+
+                promise ko sayo lahat ng gusto mo
+                at lahat ng gusto kong ibigay
+                ibibigay ko sayo
+
+                love na love po kita kaya wag ikaw susuko
+                sa buhay at patuloy ka pong lumaban
+                dahil palagi ako nandito sa tabi mo
+                na pwede mong sandalan kahit kailan
+
+                mahal na mahal kita ❤️
+            </div>
+
+            <button class="gift-btn" onclick="location.href='Tula.html'">
+                Open This😁
+            </button>
+        </div>
+    </div>
+
+    <script>
+  
+        setInterval(() => {
+            const heart = document.createElement("div");
+            heart.innerHTML = "❤️";
+            heart.classList.add("heart");
+            heart.style.left = Math.random() * window.innerWidth + "px";
+            heart.style.fontSize = (Math.random() * 10 + 15) + "px";
+            document.body.appendChild(heart);
+
+            setTimeout(() => heart.remove(), 4000);
+        }, 500);
+    </script>
+
+</body>
+</html>
